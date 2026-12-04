@@ -1,0 +1,104 @@
+{
+  "experiment_name": "qyran_dispatch_classification",
+  "registered_model_name": "qyran-dispatch-classifier",
+  "champion_version": "1",
+  "champion_run_name": "tfidf_logreg_balanced",
+  "dataset_source": "nataliaElv/disaster_response_messages (Appen/Figure Eight, 23,673 non-empty messages across train+test)",
+  "train_rows": 21045,
+  "test_rows": 2628,
+  "qyran_wav_clips_audited": 18,
+  "top_positive_terms": [
+    {
+      "term": "destroyed",
+      "weight": 7.1223
+    },
+    {
+      "term": "rescue",
+      "weight": 6.9679
+    },
+    {
+      "term": "power",
+      "weight": 6.7777
+    },
+    {
+      "term": "dead",
+      "weight": 6.6942
+    },
+    {
+      "term": "medical",
+      "weight": 6.5559
+    },
+    {
+      "term": "electricity",
+      "weight": 5.8571
+    },
+    {
+      "term": "collapsed",
+      "weight": 5.8334
+    },
+    {
+      "term": "killed",
+      "weight": 5.6681
+    },
+    {
+      "term": "hospital",
+      "weight": 5.5685
+    },
+    {
+      "term": "health",
+      "weight": 5.4895
+    },
+    {
+      "term": "buildings",
+      "weight": 5.4055
+    },
+    {
+      "term": "fires",
+      "weight": 5.3945
+    },
+    {
+      "term": "houses",
+      "weight": 5.0405
+    },
+    {
+      "term": "homes",
+      "weight": 4.8184
+    },
+    {
+      "term": "death",
+      "weight": 4.6566
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "2cd02c029f2e40af88c6e6785441ddb1",
+      "run_name": "tfidf_logreg_balanced",
+      "version": "1",
+      "accuracy": 0.8056,
+      "f1_score": 0.6126,
+      "precision": 0.5387,
+      "recall": 0.71,
+      "roc_auc": 0.8471
+    },
+    {
+      "run_id": "54bab552118a4ec2b6fbf6cd75d1bd26",
+      "run_name": "tfidf_sgd_logloss",
+      "version": "2",
+      "accuracy": 0.7751,
+      "f1_score": 0.5904,
+      "precision": 0.4874,
+      "recall": 0.7487,
+      "roc_auc": 0.844
+    },
+    {
+      "run_id": "aacdd158752e4c0b88b41f79d36dbf47",
+      "run_name": "tfidf_svd_random_forest",
+      "version": "3",
+      "accuracy": 0.6591,
+      "f1_score": 0.4428,
+      "precision": 0.3426,
+      "recall": 0.6257,
+      "roc_auc": 0.7243
+    }
+  ]
+}

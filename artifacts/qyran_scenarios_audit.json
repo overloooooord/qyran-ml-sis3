@@ -1,0 +1,264 @@
+{
+  "total_wav_clips": 18,
+  "p1_clips": 8,
+  "mean_snr_db": 33.39,
+  "mean_rms_db": -15.89,
+  "clips": [
+    {
+      "scenario": "astana_expo",
+      "clip_id": "a01",
+      "lang": "kk",
+      "duration_sec": 12.66,
+      "rms_db": -19.3,
+      "snr_db": 23.9,
+      "voice_activity_ratio": 0.53,
+      "detected_kind": "drone",
+      "priority": 1,
+      "location": "Квадрат 7 (Восточный сектор EXPO)",
+      "services": [
+        "Мониторинг БПЛА"
+      ]
+    },
+    {
+      "scenario": "astana_expo",
+      "clip_id": "a02",
+      "lang": "kk",
+      "duration_sec": 11.89,
+      "rms_db": -17.9,
+      "snr_db": 24.3,
+      "voice_activity_ratio": 0.56,
+      "detected_kind": "fire_smoke",
+      "priority": 1,
+      "location": "МВЦ EXPO · Павильон C2 / Нұр-Әлем",
+      "services": [
+        "101 ДЧС"
+      ]
+    },
+    {
+      "scenario": "astana_expo",
+      "clip_id": "a03",
+      "lang": "ru",
+      "duration_sec": 13.52,
+      "rms_db": -17.3,
+      "snr_db": 25.2,
+      "voice_activity_ratio": 0.53,
+      "detected_kind": "crowd",
+      "priority": 2,
+      "location": "Южный вход МВЦ EXPO",
+      "services": [
+        "102 Полиция"
+      ]
+    },
+    {
+      "scenario": "astana_expo",
+      "clip_id": "a04",
+      "lang": "kk",
+      "duration_sec": 10.09,
+      "rms_db": -19.9,
+      "snr_db": 21.9,
+      "voice_activity_ratio": 0.58,
+      "detected_kind": "order",
+      "priority": 2,
+      "location": "Южный вход МВЦ EXPO",
+      "services": []
+    },
+    {
+      "scenario": "astana_expo",
+      "clip_id": "a05",
+      "lang": "kk",
+      "duration_sec": 5.03,
+      "rms_db": -18.6,
+      "snr_db": 24.6,
+      "voice_activity_ratio": 0.43,
+      "detected_kind": "ack",
+      "priority": 4,
+      "location": "МВЦ EXPO · Павильон C2 / Нұр-Әлем",
+      "services": []
+    },
+    {
+      "scenario": "astana_expo",
+      "clip_id": "a06",
+      "lang": "ru",
+      "duration_sec": 12.13,
+      "rms_db": -18.2,
+      "snr_db": 23.6,
+      "voice_activity_ratio": 0.51,
+      "detected_kind": "infrastructure",
+      "priority": 1,
+      "location": "Подстанция «Левобережье» (110 кВ)",
+      "services": [
+        "Аварийная РЭК"
+      ]
+    },
+    {
+      "scenario": "astana_expo",
+      "clip_id": "a07",
+      "lang": "kk",
+      "duration_sec": 9.61,
+      "rms_db": -20.6,
+      "snr_db": 22.4,
+      "voice_activity_ratio": 0.53,
+      "detected_kind": "casualties",
+      "priority": 1,
+      "location": "ТРЦ MEGA Silk Way",
+      "services": [
+        "103 СМП"
+      ]
+    },
+    {
+      "scenario": "astana_expo",
+      "clip_id": "a08",
+      "lang": "kk",
+      "duration_sec": 10.88,
+      "rms_db": -19.9,
+      "snr_db": 22.8,
+      "voice_activity_ratio": 0.51,
+      "detected_kind": "neutralized",
+      "priority": 3,
+      "location": "Квадрат 8 (Зона посадки БПЛА)",
+      "services": []
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t01",
+      "lang": "kk",
+      "duration_sec": 11.16,
+      "rms_db": -13.5,
+      "snr_db": 40.9,
+      "voice_activity_ratio": 0.65,
+      "detected_kind": "drone",
+      "priority": 1,
+      "location": "Квадрат 7",
+      "services": [
+        "Мониторинг БПЛА"
+      ]
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t02",
+      "lang": "kk",
+      "duration_sec": 10.65,
+      "rms_db": -12.4,
+      "snr_db": 42.0,
+      "voice_activity_ratio": 0.65,
+      "detected_kind": "armed",
+      "priority": 1,
+      "location": "ул. Зенкова, 24",
+      "services": [
+        "102 Полиция"
+      ]
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t03",
+      "lang": "kk",
+      "duration_sec": 9.05,
+      "rms_db": -13.6,
+      "snr_db": 41.1,
+      "voice_activity_ratio": 0.63,
+      "detected_kind": "crowd",
+      "priority": 2,
+      "location": "Көк базар (Зелёный базар)",
+      "services": [
+        "102 Полиция"
+      ]
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t04",
+      "lang": "kk",
+      "duration_sec": 11.09,
+      "rms_db": -13.4,
+      "snr_db": 41.5,
+      "voice_activity_ratio": 0.64,
+      "detected_kind": "order",
+      "priority": 2,
+      "location": "ул. Зенкова, 24",
+      "services": []
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t05",
+      "lang": "kk",
+      "duration_sec": 2.64,
+      "rms_db": -14.5,
+      "snr_db": 39.8,
+      "voice_activity_ratio": 0.61,
+      "detected_kind": "ack",
+      "priority": 4,
+      "location": "ул. Зенкова, 24",
+      "services": []
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t06",
+      "lang": "kk",
+      "duration_sec": 8.01,
+      "rms_db": -13.7,
+      "snr_db": 41.2,
+      "voice_activity_ratio": 0.63,
+      "detected_kind": "drone",
+      "priority": 1,
+      "location": "Квадрат 8",
+      "services": [
+        "Мониторинг БПЛА"
+      ]
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t07",
+      "lang": "ru",
+      "duration_sec": 9.12,
+      "rms_db": -12.6,
+      "snr_db": 41.9,
+      "voice_activity_ratio": 0.64,
+      "detected_kind": "fire_smoke",
+      "priority": 2,
+      "location": "ул. Зенкова, 24",
+      "services": [
+        "101 ДЧС"
+      ]
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t08",
+      "lang": "kk",
+      "duration_sec": 9.19,
+      "rms_db": -13.5,
+      "snr_db": 41.3,
+      "voice_activity_ratio": 0.62,
+      "detected_kind": "evacuated",
+      "priority": 2,
+      "location": "ул. Зенкова, 24",
+      "services": []
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t09",
+      "lang": "kk",
+      "duration_sec": 9.09,
+      "rms_db": -12.9,
+      "snr_db": 41.7,
+      "voice_activity_ratio": 0.57,
+      "detected_kind": "casualties",
+      "priority": 1,
+      "location": "Пр. Жібек Жолы",
+      "services": [
+        "103 СМП"
+      ]
+    },
+    {
+      "scenario": "almaty_zenkova",
+      "clip_id": "t10",
+      "lang": "kk",
+      "duration_sec": 7.99,
+      "rms_db": -14.3,
+      "snr_db": 41.0,
+      "voice_activity_ratio": 0.57,
+      "detected_kind": "neutralized",
+      "priority": 3,
+      "location": "Квадрат 8",
+      "services": []
+    }
+  ]
+}
