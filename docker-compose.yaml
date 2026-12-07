@@ -1,0 +1,29 @@
+services:
+  mlflow:
+    build: .
+    container_name: qyran-mlflow
+    ports:
+      - "5000:5000"
+    command: mlflow ui --backend-store-uri sqlite:///mlflow.db --host 0.0.0.0 --port 5000
+
+  api:
+    build: .
+    container_name: qyran-api
+    ports:
+      - "8000:8000"
+    environment:
+      - MLFLOW_TRACKING_URI=sqlite:///mlflow.db
+    depends_on:
+      - mlflow
+    command: uvicorn main:app --host 0.0.0.0 --port 8000
+
+  frontend:
+    build: .
+    container_name: qyran-frontend
+    ports:
+      - "8501:8501"
+    environment:
+      - API_URL=http://api:8000
+    depends_on:
+      - api
+    command: streamlit run app.py --server.port 8501 --server.address 0.0.0.0
